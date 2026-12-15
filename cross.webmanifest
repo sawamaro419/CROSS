@@ -1,1 +1,19 @@
-
+{
+  "id": "./cross-title-test-v14.html",
+  "name": "CROSS — Royal Palace",
+  "short_name": "CROSS",
+  "start_url": "./cross-title-test-v14.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#100805",
+  "theme_color": "#100805",
+  "icons": [
+    {
+      "src": "cross-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
