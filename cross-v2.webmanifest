@@ -1,0 +1,19 @@
+{
+  "id": "./cross-v2-title.html",
+  "name": "CROSS V2.0 — Royal Palace",
+  "short_name": "CROSS V2",
+  "start_url": "./cross-v2-title.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#100805",
+  "theme_color": "#100805",
+  "icons": [
+    {
+      "src": "cross-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
